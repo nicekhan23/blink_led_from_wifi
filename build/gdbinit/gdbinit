@@ -1,0 +1,2 @@
+source /home/darkhan/workspace/blink_led_from_wifi/build/gdbinit/symbols
+source /home/darkhan/workspace/blink_led_from_wifi/build/gdbinit/connect
