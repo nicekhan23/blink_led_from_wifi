@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "blink_led_from_wifi",
-    "project_version":    "1",
+    "project_version":    "4c783ca-dirty",
     "project_path":       "/home/darkhan/workspace/blink_led_from_wifi",
     "idf_path":           "/home/darkhan/esp/esp-idf",
     "build_dir":          "/home/darkhan/workspace/blink_led_from_wifi/build",
